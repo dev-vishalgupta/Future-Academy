@@ -63,6 +63,7 @@ Welcome to the official repository of **Future Academy**, a premier coaching ins
 ```text
 Future-Academy/
 ├── index.html                  # Main rebuilt landing page
+├── download-app.html           # Dedicated official Android app download page
 ├── about-developer.html        # Developer profile & portfolio showcase
 ├── classes.html                # Classes & video lecture index
 ├── study-materials.html        # Downloadable notes & syllabus materials
@@ -75,9 +76,13 @@ Future-Academy/
 ├── css/
 │   └── pages/
 │       ├── home.css            # Complete design system & landing page CSS
+│       ├── download-app.css    # Dedicated Android app download page styles
 │       └── about-developer.css # Developer profile styles & responsive rules
 ├── js/
+│   ├── app-config.js           # Centralized Android APK release configuration
 │   └── landing.js              # Theme engine, mobile menu, and scroll reveal
+├── downloads/
+│   └── future-academy-v1.apk   # Official signed Android application package (APK)
 ├── images/
 │   ├── hero-illustration.svg   # Custom STEM & Education vector graphic
 │   ├── favicon.svg             # Brand graduation cap favicon
