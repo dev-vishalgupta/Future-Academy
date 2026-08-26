@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://futureacademy.angelmindai.com/sitemap.xml

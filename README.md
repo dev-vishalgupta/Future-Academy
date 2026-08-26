@@ -4,9 +4,9 @@
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Responsive](https://img.shields.io/badge/Mobile--First-Responsive-success)](https://dev-vishalgupta.github.io/Future-Academy/)
+[![Responsive](https://img.shields.io/badge/Mobile--First-Responsive-success)](https://futureacademy.angelmindai.com/)
 
-Welcome to the official repository of **Future Academy**, a premier coaching institute based in **Isuapur, Saran, Bihar**. Future Academy delivers concept-driven education in **Mathematics and Science** for students from **Class 8th to 12th (BSEB & CBSE)**, along with specialized **Board Crash Courses**, **ITI Preparation**, and **Polytechnic Entrance Preparation**.
+Welcome to the official repository of **Future Academy**, a premier coaching institute based in **Ishuapur, Saran, Bihar**. Future Academy delivers concept-driven education in **Mathematics and Science** for students from **Class 8th to 12th (BSEB & CBSE)**, along with specialized **Board Crash Courses**, **ITI Preparation**, and **Polytechnic Entrance Preparation**.
 
 ---
 
@@ -20,7 +20,7 @@ Welcome to the official repository of **Future Academy**, a premier coaching ins
   - Background scroll-locking mobile navigation drawer.
   - Fluid `clamp()` typography and touch-optimized action targets.
   - Strict layout containment with zero horizontal scrolling.
-- 📍 **Verified Location & Google Maps Integration**: Direct 1-tap navigation to the academy at **1st Floor, Isuapur Bajar, Near KYP, Saran, Bihar – 841411**.
+- 📍 **Verified Location & Google Maps Integration**: Direct 1-tap navigation to the academy at **1st Floor, Ishuapur Bajar, Near KYP, Saran, Bihar – 841411**.
 - 💬 **Instant WhatsApp Inquiries**: Direct one-click messaging to academy counselor (+91 9309323018).
 
 ---
@@ -50,7 +50,7 @@ Welcome to the official repository of **Future Academy**, a premier coaching ins
 
 ## 🏢 Institute Information & Contact
 
-- **📍 Address**: 1st Floor, Isuapur Bajar, Near KYP, Saran, Bihar – 841411
+- **📍 Address**: 1st Floor, Ishuapur Bajar, Near KYP, Saran, Bihar – 841411
 - **🗺️ Google Maps**: [Open Academy in Google Maps](https://maps.app.goo.gl/1eFw1gsszNsvboUR7?g_st=ac)
 - **📞 Phone**: [+91 9309323018](tel:+919309323018)
 - **💬 WhatsApp**: [Chat on WhatsApp (+91 9309323018)](https://wa.me/919309323018)
@@ -62,22 +62,21 @@ Welcome to the official repository of **Future Academy**, a premier coaching ins
 
 ```text
 Future-Academy/
-├── index.html                  # Main rebuilt landing page
+├── index.html                  # Main landing page & center overview
+├── classes-8-10.html           # Class 8th to 10th foundational coaching page
+├── classes-11-12.html          # Class 11th & 12th intermediate coaching page
+├── board-crash-courses.html    # 10th & 12th board exam crash courses page
+├── iti-polytechnic.html        # ITI & Polytechnic coaching & preparation page
 ├── download-app.html           # Dedicated official Android app download page
 ├── about-developer.html        # Developer profile & portfolio showcase
-├── classes.html                # Classes & video lecture index
-├── study-materials.html        # Downloadable notes & syllabus materials
-├── quizzes.html                # Chapter-wise quizzes & practice tests
-├── forum.html                  # Student discussion & doubt forum
-├── contact.html                # Contact & inquiry page
-├── login.html                  # Student / faculty portal login
-├── register.html               # Student registration portal
-├── register-student.html       # Offline student admission record form
+├── robots.txt                  # Search engine crawl control file
+├── sitemap.xml                 # Canonical XML sitemap for Google Search
 ├── css/
 │   └── pages/
-│       ├── home.css            # Complete design system & landing page CSS
+│       ├── home.css            # Complete design system & core CSS
+│       ├── services.css        # Service & course page components & responsive rules
 │       ├── download-app.css    # Dedicated Android app download page styles
-│       └── about-developer.css # Developer profile styles & responsive rules
+│       └── about-developer.css # Developer profile styles
 ├── js/
 │   ├── app-config.js           # Centralized Android APK release configuration
 │   └── landing.js              # Theme engine, mobile menu, and scroll reveal
