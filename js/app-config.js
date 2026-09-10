@@ -8,16 +8,16 @@
 const APP_CONFIG = {
     appName: "Future Academy",
     packageName: "com.futureacademy.app",
-    version: "1.0.0",
-    versionCode: 1,
-    fileSize: "21.0 MB",
-    fileSizeBytes: 22015039,
-    releaseDate: "August 2026",
+    version: "2.1.0",
+    versionCode: 3,
+    fileSize: "21.5 MB",
+    fileSizeBytes: 22528132,
+    releaseDate: "September 2026",
     minAndroidVersion: "Android 7.0 (Nougat, API 24) or higher",
     targetAndroidVersion: "Android 15 (API 35)",
-    apkFilename: "future-academy-v1.apk",
+    apkFilename: "future-academy-v2.1.0.apk",
     // Local direct APK download path
-    apkDownloadUrl: "downloads/future-academy-v1.apk"
+    apkDownloadUrl: "downloads/future-academy-v2.1.0.apk"
 };
 
 // Auto-hydrate DOM elements if they exist

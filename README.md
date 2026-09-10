@@ -81,7 +81,7 @@ Future-Academy/
 │   ├── app-config.js           # Centralized Android APK release configuration
 │   └── landing.js              # Theme engine, mobile menu, and scroll reveal
 ├── downloads/
-│   └── future-academy-v1.apk   # Official signed Android application package (APK)
+│   └── future-academy-v2.1.0.apk   # Official signed Android application package (APK)
 ├── images/
 │   ├── hero-illustration.svg   # Custom STEM & Education vector graphic
 │   ├── favicon.svg             # Brand graduation cap favicon
