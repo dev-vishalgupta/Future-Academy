@@ -7,7 +7,9 @@
 
 const APP_CONFIG = {
     appName: "Future Academy",
-    packageName: "com.futureacademy.app",
+    packageName: "com.angelmindai.futureacademy",
+    // Note: version/apkFilename below reflect the local direct-download APK currently stored in downloads/.
+    // Intended initial Google Play release versionName is "1.0.0".
     version: "2.1.0",
     versionCode: 3,
     fileSize: "21.5 MB",
